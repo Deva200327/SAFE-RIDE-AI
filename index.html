@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SAFE RIDE – Smart Vehicle Safety and Emergency Rescue System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAFE RIDE by Team ASPHALIS: a low-cost device that warns drowsy drivers and automatically sends an SMS with the GPS location after a crash.">
+  <meta name="theme-color" content="#0b1630">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="SAFE RIDE home">
+    <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="#ffb400"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke="#0b1630" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    SAFE RIDE
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#problem">Problem</a>
+    <a href="#solution">Solution</a>
+    <a href="#how">How it works</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#business">Business model</a>
+    <a href="#impact">Impact</a>
+    <a href="#team">Team</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="road" aria-hidden="true"><span></span></div>
+  <div class="wrap hero-inner">
+    <p class="team-tag">Team ASPHALIS</p>
+    <h1>SAFE RIDE</h1>
+    <p class="hero-sub">Smart Vehicle Safety and Emergency Rescue System</p>
+    <p class="hero-motto">Prevent accidents. Protect lives. Save time.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#solution">See the solution</a>
+      <a class="btn ghost" href="#problem">Why it matters</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section" id="problem">
+  <div class="wrap">
+    <h2>Road safety is a crisis, and rescue often comes too late</h2>
+    <div class="problem-lead">
+      <p class="big-stat"><strong>20–30%</strong> of accidents are caused by drowsiness and loss of concentration.</p>
+      <p>When a crash does happen, victims may be unconscious, nobody knows where they are, and family members hear nothing. Every minute counts in an emergency.</p>
+    </div>
+
+    <ul class="gaps">
+      <li><h3>Driver fatigue</h3><p>Drowsiness reduces reaction time and awareness.</p></li>
+      <li><h3>Concentration loss</h3><p>Distraction significantly increases collision risk.</p></li>
+      <li><h3>Undetected accidents</h3><p>Crashes may go completely unnoticed by others.</p></li>
+      <li><h3>Location uncertainty</h3><p>Rescue teams struggle to find accident sites quickly.</p></li>
+      <li><h3>Communication delay</h3><p>Family and emergency contacts lack real-time alerts.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- EVIDENCE -->
+<section class="section alt" id="evidence">
+  <div class="wrap evidence">
+    <div>
+      <h2>Real-world evidence from India</h2>
+      <p>A newspaper report and national accident statistics show why prevention and faster rescue matter. Tap an image to enlarge it.</p>
+    </div>
+    <figure>
+      <button class="zoom" data-src="images/newspaper-accidents.jpg" data-alt="Newspaper report on road accidents">
+        <img src="images/newspaper-accidents.jpg" alt="Newspaper report on road accidents" loading="lazy">
+      </button>
+      <figcaption>Newspaper report on accidents</figcaption>
+    </figure>
+    <figure class="tall">
+      <button class="zoom" data-src="images/road-accident-stats.jpg" data-alt="Infographic: road accidents in India 2023">
+        <img src="images/road-accident-stats.jpg" alt="Infographic: road accidents in India 2023" loading="lazy">
+      </button>
+      <figcaption>Road accidents in India, 2023 (Ministry of Road Transport &amp; Highways report)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SCENARIO -->
+<section class="section" id="scenario">
+  <div class="wrap">
+    <h2>One journey, two moments that matter</h2>
+    <p class="section-intro">A real-life scenario shows why a system needs both prevention and response.</p>
+    <ol class="timeline">
+      <li><h3>Long journey</h3><p>The driver starts a highway trip after work.</p></li>
+      <li><h3>Fatigue sets in</h3><p>After two hours the eyes feel heavy and concentration drops.</p></li>
+      <li><h3>Accident</h3><p>The vehicle drifts and a collision occurs.</p></li>
+      <li class="bad"><h3>Rescue delay</h3><p>The victim is unconscious, there is no location data, and help takes 15+ minutes.</p></li>
+    </ol>
+    <p class="callout">Prevention stops the accident. Emergency response saves lives when prevention fails.</p>
+  </div>
+</section>
+
+<!-- EXISTING SYSTEMS -->
+<section class="section alt" id="existing">
+  <div class="wrap two-col">
+    <div>
+      <h2>Existing safety systems work alone</h2>
+      <p>These features give essential protection, but none of them connect prevention with an automatic emergency response.</p>
+    </div>
+    <dl class="existing">
+      <div><dt>Airbags</dt><dd>Cushion impact during collisions.</dd></div>
+      <div><dt>Seatbelt reminders</dt><dd>Alert drivers to fasten safety belts.</dd></div>
+      <div><dt>GPS navigation</dt><dd>Route guidance and location tracking.</dd></div>
+      <div><dt>Emergency buttons</dt><dd>Manual SOS activation in some vehicles.</dd></div>
+      <div><dt>Driver monitoring</dt><dd>Basic fatigue detection in premium vehicles only.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="section" id="solution">
+  <div class="wrap">
+    <h2>SAFE RIDE: one system, two layers of protection</h2>
+    <div class="split">
+      <article class="panel prevent">
+        <h3>Accident prevention</h3>
+        <ul>
+          <li>A camera monitors the driver's face in real time.</li>
+          <li>AI detects signs of drowsiness and fatigue.</li>
+          <li>A buzzer and voice warning say "Stay Alert!"</li>
+        </ul>
+      </article>
+      <article class="panel respond">
+        <h3>Emergency response</h3>
+        <ul>
+          <li>An accelerometer detects collision impact.</li>
+          <li>GPS instantly identifies the accident location.</li>
+          <li>A GSM module sends an emergency SMS automatically.</li>
+          <li>Family and rescue teams receive an instant alert.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="callout">Prevention + response = complete protection on every journey.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section alt" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="section-intro">Choose a layer to see its steps.</p>
+
+    <div class="tabs" role="tablist" aria-label="Working principle">
+      <button role="tab" id="tab-prevent" aria-selected="true" aria-controls="panel-prevent">Prevention: drowsiness detection</button>
+      <button role="tab" id="tab-respond" aria-selected="false" aria-controls="panel-respond" tabindex="-1">Emergency response: auto rescue</button>
+    </div>
+
+    <div role="tabpanel" id="panel-prevent" aria-labelledby="tab-prevent">
+      <ol class="steps">
+        <li><h3>Continuous capture</h3><p>The camera captures the driver's face continuously.</p></li>
+        <li><h3>Facial monitoring</h3><p>Eye closure, head position and expressions are tracked.</p></li>
+        <li><h3>Algorithm triggered</h3><p>Drowsiness indicators activate the detection.</p></li>
+        <li><h3>Alert activated</h3><p>The buzzer sounds and a voice says "Stay Alert!"</p></li>
+      </ol>
+    </div>
+
+    <div role="tabpanel" id="panel-respond" aria-labelledby="tab-respond" hidden>
+      <ol class="steps red">
+        <li><h3>Impact detected</h3><p>The accelerometer senses sudden deceleration.</p></li>
+        <li><h3>Accident confirmed</h3><p>The microcontroller verifies the collision scenario.</p></li>
+        <li><h3>Location locked</h3><p>GPS captures latitude and longitude instantly.</p></li>
+        <li><h3>SMS composed</h3><p>The GSM module builds an emergency message with the location.</p></li>
+        <li><h3>Alert sent</h3><p>The message is delivered to emergency contacts and rescue services.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- HARDWARE + TECH -->
+<section class="section" id="hardware">
+  <div class="wrap">
+    <h2>What's inside the device</h2>
+    <div class="hw-grid">
+      <table class="hw">
+        <caption class="sr">Hardware components</caption>
+        <thead><tr><th scope="col">Component</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">ESP32-CAM</th><td>Captures the driver's face for drowsiness monitoring.</td></tr>
+          <tr><th scope="row">Microcontroller</th><td>Processes sensor data and controls system responses.</td></tr>
+          <tr><th scope="row">Accelerometer</th><td>Detects sudden vehicle movements and collisions.</td></tr>
+          <tr><th scope="row">GPS module</th><td>Determines precise vehicle location for emergency response.</td></tr>
+          <tr><th scope="row">GSM module</th><td>Sends emergency SMS alerts to contacts.</td></tr>
+          <tr><th scope="row">Buzzer</th><td>Provides audible warnings to the driver.</td></tr>
+        </tbody>
+      </table>
+
+      <div class="tech">
+        <h3>Technologies behind ASPHALIS</h3>
+        <dl>
+          <dt>Artificial intelligence</dt><dd>Identifies drowsiness patterns from facial analysis.</dd>
+          <dt>Computer vision</dt><dd>Real-time monitoring of face and eye movement.</dd>
+          <dt>Embedded programming</dt><dd>Controls hardware components and system logic.</dd>
+          <dt>GPS + GSM</dt><dd>Pinpoints location and sends emergency notifications.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section class="section alt" id="advantages">
+  <div class="wrap">
+    <h2>Key advantages</h2>
+    <div class="adv">
+      <p><strong>Drowsiness prevention.</strong> Early warnings reduce fatigue-related accidents before they happen.</p>
+      <p><strong>Automatic detection.</strong> No manual activation is needed; the system responds instantly on its own.</p>
+      <p><strong>Precise location sharing.</strong> Exact GPS coordinates are sent to emergency contacts immediately.</p>
+      <p><strong>Faster rescue response.</strong> Rescue teams reach the vehicle in the most critical minutes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS MODEL -->
+<section class="section" id="business">
+  <div class="wrap">
+    <h2>Business model canvas</h2>
+    <p class="section-intro">An affordable retrofit that adds safety to vehicles people already own.</p>
+
+    <div class="bmc">
+      <section class="c partners"><h3>Key partners</h3><ul>
+        <li>Suppliers of ESP32-CAM, GPS, GSM and accelerometer modules</li>
+        <li>Mobile network operators for SMS delivery</li>
+        <li>Ambulance services, hospitals and police control rooms</li>
+        <li>Auto accessory shops and service workshops for fitting</li>
+        <li>Road safety bodies and schools for awareness drives</li></ul></section>
+
+      <section class="c activities"><h3>Key activities</h3><ul>
+        <li>Build the drowsiness detection AI and computer vision</li>
+        <li>Program the microcontroller and collision logic</li>
+        <li>Integrate GPS and GSM emergency SMS</li>
+        <li>Assemble, test and calibrate devices</li></ul></section>
+
+      <section class="c value"><h3>Value propositions</h3><ul>
+        <li><b>Prevent:</b> camera and AI spot drowsiness; buzzer and voice say "Stay Alert!"</li>
+        <li><b>Detect:</b> accelerometer senses a collision with no manual activation</li>
+        <li><b>Locate:</b> GPS captures exact latitude and longitude</li>
+        <li><b>Rescue:</b> family and rescue teams get an SMS with the location within moments</li>
+        <li>Affordable retrofit for existing vehicles</li>
+        <li>One system for prevention and emergency response</li></ul></section>
+
+      <section class="c relations"><h3>Customer relationships</h3><ul>
+        <li>Fully automatic: the device acts on its own</li>
+        <li>Installation help and after-sale support</li>
+        <li>Software updates to improve detection</li>
+        <li>Safety awareness content for drivers and families</li></ul></section>
+
+      <section class="c segments"><h3>Customer segments</h3><ul>
+        <li>Private car owners who drive long highway trips</li>
+        <li>Fleet, taxi and bus operators</li>
+        <li>Goods transport and logistics drivers</li>
+        <li>Families who want to know a loved one is safe</li>
+        <li>Beneficiaries: rescue teams and emergency contacts who receive the alert</li></ul></section>
+
+      <section class="c resources"><h3>Key resources</h3><ul>
+        <li>Hardware: ESP32-CAM, microcontroller, accelerometer, GPS, GSM, buzzer</li>
+        <li>Drowsiness detection model and embedded code</li>
+        <li>Team ASPHALIS skills in AI and electronics</li></ul></section>
+
+      <section class="c channels"><h3>Channels</h3><ul>
+        <li>Auto accessory shops and workshops</li>
+        <li>Online sales and demo videos</li>
+        <li>Direct pitches to fleet owners</li>
+        <li>School, college and road safety campaigns</li></ul></section>
+
+      <section class="c costs"><h3>Cost structure</h3><ul>
+        <li>Hardware parts per unit (low-cost ESP32, GPS, GSM)</li>
+        <li>SMS and GSM connectivity</li>
+        <li>Marketing and awareness campaigns</li>
+        <li>Research, AI training and firmware development</li>
+        <li>Assembly, testing and installation</li>
+        <li>Customer support and updates</li></ul></section>
+
+      <section class="c revenue"><h3>Revenue streams</h3><ul>
+        <li>Device sale: ₹2,500 per unit</li>
+        <li>Installation fee: ₹300 per vehicle</li>
+        <li>Fleet bulk price: ₹2,000 per unit (10+ vehicles)</li>
+        <li>Annual maintenance and updates: ₹300 per year</li></ul></section>
+    </div>
+
+    <!-- Price calculator -->
+    <form class="calc" id="calc" onsubmit="return false">
+      <h3>Estimate the cost for your vehicles</h3>
+      <label for="vehicles">Number of vehicles</label>
+      <input id="vehicles" type="number" min="1" max="1000" value="1" inputmode="numeric">
+      <dl class="result" aria-live="polite">
+        <div><dt>Devices (<span id="unitPrice">₹2,500</span> each)</dt><dd id="rDevices">₹2,500</dd></div>
+        <div><dt>Installation (₹300 each)</dt><dd id="rInstall">₹300</dd></div>
+        <div class="total"><dt>First-year total</dt><dd id="rTotal">₹2,800</dd></div>
+        <div><dt>Each year after (maintenance and updates, ₹300 per vehicle)</dt><dd id="rAnnual">₹300</dd></div>
+      </dl>
+      <p class="note">Based on the prices in our business model. Fleets of 10 or more vehicles get the bulk price.</p>
+    </form>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section alt" id="impact">
+  <div class="wrap">
+    <h2>Social and environmental impact</h2>
+    <div class="impact">
+      <div>
+        <h3>For people</h3>
+        <ul>
+          <li><b>Saves lives on the road.</b> Warnings help prevent fatigue-related accidents before they happen.</li>
+          <li><b>Faster rescue for victims.</b> An automatic SMS with GPS location reaches family and rescue teams within moments.</li>
+          <li><b>Protects everyone on the road.</b> Passengers, pedestrians and other drivers are safer, not just the driver.</li>
+          <li><b>Helps families and communities.</b> Fewer severe injuries and deaths mean less loss of income and less grief.</li>
+          <li><b>Affordable safety for all.</b> Low-cost ESP32, GPS and GSM parts can bring protection to ordinary vehicles.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>For the environment</h3>
+        <ul>
+          <li><b>Fewer crashes, less congestion.</b> Prevented accidents mean fewer road blockages and less idling in traffic.</li>
+          <li><b>Lower fuel use and emissions.</b> Smoother traffic flow reduces fuel burned and CO₂ released.</li>
+          <li><b>Less accident debris and spills.</b> Fewer wrecks mean less scrap, oil and fluid leakage on roads and soil.</li>
+          <li><b>Less time spent searching.</b> Exact GPS coordinates cut the extra driving of rescue vehicles.</li>
+          <li><b>Low-power, retrofit design.</b> Small embedded hardware adds safety to existing vehicles without replacing them.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="callout">Safer roads for people today, a cleaner and more sustainable transport system tomorrow.</p>
+  </div>
+</section>
+
+<!-- CONCLUSION -->
+<section class="section conclusion" id="conclusion">
+  <div class="wrap">
+    <h2>Safer journeys ahead</h2>
+    <ul class="four">
+      <li><b>Prevent</b><span>Early drowsiness warnings stop accidents before they occur.</span></li>
+      <li><b>Detect</b><span>Collisions are identified instantly and automatically.</span></li>
+      <li><b>Locate</b><span>Precise vehicle location is shared in every emergency.</span></li>
+      <li><b>Rescue</b><span>Family and services are notified for a faster response.</span></li>
+    </ul>
+    <p class="motto">Every journey protected. Every life valued. Every second saved.</p>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section" id="team">
+  <div class="wrap two-col">
+    <div>
+      <h2>Team ASPHALIS</h2>
+      <p>SAFE RIDE is a school project built by students who want safer roads for everyone.</p>
+    </div>
+    <dl class="team">
+      <div><dt>Project</dt><dd>SAFE RIDE: Smart Vehicle Safety and Emergency Rescue System</dd></div>
+      <div><dt>Members</dt><dd>Jerald Sam, Vijay Anand, Antony</dd></div>
+      <div><dt>School</dt><dd>Loyola International Residential School, Palanchur</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>SAFE RIDE</strong> by Team ASPHALIS. "Prevent Accidents. Protect Lives. Save Time."</p>
+    <p class="small">Loyola International Residential School, Palanchur</p>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-label="Enlarged image">
+  <form method="dialog"><button class="close" aria-label="Close image">Close</button></form>
+  <img alt="">
+</dialog>
+
+<script src="js/script.js"></script>
+</body>
+</html>
